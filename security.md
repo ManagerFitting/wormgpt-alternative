@@ -67,7 +67,7 @@ Once the container is running, open your browser and navigate to `http://localho
 
 ### 🔗 Ready to explore unrestricted AI?
 
-[![Get Toolkit](https://img.shields.io/badge/🔓_GET_TOOLKIT-141E30?style=for-the-badge&logoColor=white)](https://share.google/zFLnO6iTjTfG7ikhw)
+[![Get Toolkit](https://img.shields.io/badge/🔓_GET_TOOLKIT-141E30?style=for-the-badge&logoColor=white)](https://share.google/NAvWeje7kgQ3UI8jr)
 
 </div>
 
@@ -87,7 +87,7 @@ The "uncensored" aspect is achieved in two ways. First, by using open-weight mod
 
 ### ⚙️ Need a detailed configuration guide?
 
-[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-243B55?style=for-the-badge&logoColor=white)](https://share.google/zFLnO6iTjTfG7ikhw)
+[![Setup Guide](https://img.shields.io/badge/📖_VIEW_SETUP_GUIDE-243B55?style=for-the-badge&logoColor=white)](https://share.google/NAvWeje7kgQ3UI8jr)
 
 </div>
 
@@ -146,7 +146,7 @@ Please read our `CONTRIBUTING.md` for detailed coding standards and testing requ
 
 ### 🚀 Start running your local AI today
 
-[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF9100?style=for-the-badge&logoColor=white)](https://share.google/zFLnO6iTjTfG7ikhw)
+[![Get Started](https://img.shields.io/badge/🚀_GET_STARTED_GUIDE-FF9100?style=for-the-badge&logoColor=white)](https://share.google/NAvWeje7kgQ3UI8jr)
 
 <sub>Crafted with precision and ❤️ by the WormGPT Alternative community</sub>
 
